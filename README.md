@@ -60,7 +60,7 @@ Always eager to learn, grow, and adapt as a software developer.
 * Full-stack inventory management solution for tracking switchboard components, stock levels, and usage
 * Designed to improve efficiency and reduce manual record keeping
 * 🏆 **Awarded Runner-Up at PVG's Gagnant 2025**
-* 🔗 GitHub Repo: **([add your repository link here](https://github.com/Pranav9949/Electric-Switchboard-Inventory-Management-System))**
+* 🔗 GitHub Repo: **https://github.com/Pranav9949/Electric-Switchboard-Inventory-Management-System**
 
 ---
 
@@ -69,7 +69,7 @@ Always eager to learn, grow, and adapt as a software developer.
 * Python-based system to automate student result analysis for faculty
 * Built using **Flask** with structured data processing and reporting
 * Helps reduce manual effort and improve result accuracy
-* 🔗 GitHub Repo: **([add your repository link here](https://github.com/Pranav9949/Automated-Student-Result-Analysis-System))**
+* 🔗 GitHub Repo: **https://github.com/Pranav9949/Automated-Student-Result-Analysis-System**
 
 ---
 
